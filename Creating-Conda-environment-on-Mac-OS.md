@@ -12,7 +12,7 @@ Is there an alternative or a way around this?
 **Solution**:
 1. Comment out the lines above in the _environment.yaml_ file
 2. Add the following lines in _~/.zshrc_ (for OSX=10.15) or _~/.bash_profile_ depending on the MAC-OSX you are using: (XX=OSX version number, example: 10.15 for Catalina)
-   > export MACOSX_DEPLOYMENT_TARGET=10.XX
+   > export MACOSX_DEPLOYMENT_TARGET=10.{{font color|red|XX}}
    > <br /> export CAPUT_NO_OPENMP=1
    > <br /> export CORA_NO_OPENMP=1
 3. Proceed with the steps in README.md
