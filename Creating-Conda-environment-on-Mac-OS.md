@@ -1,4 +1,4 @@
-``While following the steps given in the description file on Mac-OS (Catalina here), the following error is encountered:
+While following the steps given in the README.md file on Mac-OS (Catalina here), the following error is encountered:
 
 > ResolvePackageNotFound: 
 > <br /> – libgfortran-ng=7.3.0
@@ -15,3 +15,4 @@ Is there an alternative or a way around this?
    > export MACOSX_DEPLOYMENT_TARGET=10.XX
    > <br /> export CAPUT_NO_OPENMP=1
    > <br /> export CORA_NO_OPENMP=1
+3. Proceed with the steps in README.md
