@@ -1,4 +1,4 @@
-While following the steps given in the description file on Mac-OS (Catalina here), the following error is encountered:
+``While following the steps given in the description file on Mac-OS (Catalina here), the following error is encountered:
 
 ResolvePackageNotFound: 
   - libgfortran-ng=7.3.0
@@ -12,7 +12,7 @@ These packages are apparently available in conda only for Linux (Example: [https
 
 Solution:
 1. Comment out the lines above in the environment.yaml file
-2. Add the following in _~/.zshrc_ or _~/.bash_profile_ depending on the MAC-OSX you are using
-\n export MACOSX_DEPLOYMENT_TARGET=10.15
-\\ export CAPUT_NO_OPENMP=1
-\\ export CORA_NO_OPENMP=1
+2. Add the following in _~/.zshrc_ (for OSX=10.15) or _~/.bash_profile_ depending on the MAC-OSX you are using
+   > export MACOSX_DEPLOYMENT_TARGET=10.XX (XX=OSX version number, example: 10.15 for Catalina)
+   > export CAPUT_NO_OPENMP=1
+   > export CORA_NO_OPENMP=1
