@@ -13,6 +13,6 @@ These packages are apparently available in conda only for Linux (Example: [https
 Solution:
 1. Comment out the lines above in the environment.yaml file
 2. Add the following in _~/.zshrc_ or _~/.bash_profile_ depending on the MAC-OSX you are using
-\\ export MACOSX_DEPLOYMENT_TARGET=10.15
+\n export MACOSX_DEPLOYMENT_TARGET=10.15
 \\ export CAPUT_NO_OPENMP=1
 \\ export CORA_NO_OPENMP=1
