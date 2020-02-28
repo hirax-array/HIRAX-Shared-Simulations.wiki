@@ -11,7 +11,7 @@ Is there an alternative or a way around this?
 
 **Solution**:
 1. Comment out the lines above in the environment.yaml file
-2. Add the following lines in _~/.zshrc_ (for OSX=10.15) or _~/.bash_profile_ depending on the MAC-OSX you are using:
-   > export MACOSX_DEPLOYMENT_TARGET=10.XX (XX=OSX version number, example: 10.15 for Catalina)
+2. Add the following lines in _~/.zshrc_ (for OSX=10.15) or _~/.bash_profile_ depending on the MAC-OSX you are using: (XX=OSX version number, example: 10.15 for Catalina)
+   > export MACOSX_DEPLOYMENT_TARGET=10.XX
    > <br /> export CAPUT_NO_OPENMP=1
    > <br /> export CORA_NO_OPENMP=1
