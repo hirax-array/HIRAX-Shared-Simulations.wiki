@@ -16,3 +16,7 @@ Is there an alternative or a way around this?
    > <br /> export CAPUT_NO_OPENMP=1
    > <br /> export CORA_NO_OPENMP=1
 3. Proceed with the steps in README.md
+
+***
+
+***
