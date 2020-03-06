@@ -16,7 +16,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
    Problem with the covariance matrix persists
 
 5. run_02_2020_c_2 - Viraj (**incomplete**)\
-   Small-scale run (second attempt): 25 elements, 7 pointings, 32 bands \
+   Small-scale run (third attempt): 25 elements, 7 pointings, 32 bands \
    Same as #3 with number of k_perp bands = 10 (with k_perp varying from 0 to 0.10)\
    To tackle the problem with the covariance matrix, the foreground threshold has been decreased from 10 (in the previous runs, #3 and #4) to 3. Also, for the power spectra estimation, the threshold for the first stage of the double-KL transformation is set to 1.
 
