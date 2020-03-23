@@ -1,15 +1,15 @@
 The following simulation directories are currently present on Baobab(/srv/beegfs/scratch/users/n/nistanev/***_directory):
 
-1. run_01_2019_a - Devin \
-   Large-scale run: 49 elements, 7 pointings, 64 bands
+1. 1. run_01_2019_a - Devin \
+      Large-scale run: 49 elements, 7 pointings, 64 bands
 
-2. run_01_2019_b - Devin \
-   Large-scale run: 49 elements, 7 pointings, 64 bands (Difference between #1 and #2 unknown?)
+   2. run_01_2019_b - Devin \
+      Large-scale run: 49 elements, 7 pointings, 64 bands (Difference between #1 and #2 unknown?)
 
 3. 1. run_02_2020_c - Viraj \
-   Small-scale run (first attempt): 25 elements, 7 pointings, 32 bands \
-   Problem: With number of k_perp bands = 15 (with k_perp varying from 0 to 0.15), there seems to be some problem with the covariance matrix due to ZeroDivisionError probably (singular matrix somewhere)
-   **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky --nside=256 --freq ...)
+      Small-scale run (first attempt): 25 elements, 7 pointings, 32 bands \
+      Problem: With number of k_perp bands = 15 (with k_perp varying from 0 to 0.15), there seems to be some problem with the covariance matrix due to ZeroDivisionError probably (singular matrix somewhere)
+      **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky --nside=256 --freq ...)
 
    2. run_02_2020_c_2 - Viraj \
       Small-scale run (second attempt): 25 elements, 7 pointings, 32 bands \
@@ -45,12 +45,12 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       **Update**: Redundancy_boost=40; mmax=300
       
 4. 1. run_d_03_03_20 - Viraj\
-   Small-scale run: 25 elements, 7 pointings, 32 bands \
-   Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
-   Aim: To observe the consistency in the power spectra for different realizations of 21cm sky\
-   Problems: Run interrupted in between; The problem with the covariance matrix persists\
-   **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky **--nside=256** --freq ...)
-   **Edit**: There was nothing wrong with cora-makesky command
+      Small-scale run: 25 elements, 7 pointings, 32 bands \
+      Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
+      Aim: To observe the consistency in the power spectra for different realizations of 21cm sky\
+      Problems: Run interrupted in between; The problem with the covariance matrix persists\
+      **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky **--nside=256** --freq ...)
+      **Edit**: There was nothing wrong with cora-makesky command
 
    2. run_d_03_03_20_2 - Viraj\
       Small-scale run: 25 elements, 7 pointings, 32 bands \
