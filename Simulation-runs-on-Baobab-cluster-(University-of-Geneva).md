@@ -38,7 +38,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       mmax = 400
       **Update**: Lower number of bins for k_par direction, num=15 (instead of num=30)
 
-   7. run_03_2020_c_7 - Viraj (**IN PROGRESS**)\
+   7. run_03_2020_c_7 - Viraj\
       Double KL transformation with threshold=5 and  foreground_threshold=10
       Power spectrum estimation with threshold=1 and fg_threshold=10
       k_par num=15
@@ -57,7 +57,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
       The problem with the covariance matrix persists\
       
-   3. run_d_23_03_20 - Viraj (**IN PROGRESS**)\
+   3. run_d_23_03_20 - Viraj\
       Small-scale run: 25 elements, 7 pointings, 32 bands \
       Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
       Lower number of bins in k_par direction, num=15
