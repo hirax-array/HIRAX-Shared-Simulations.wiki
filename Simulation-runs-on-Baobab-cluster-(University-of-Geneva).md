@@ -66,14 +66,14 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
 7. 1. run_e_05_03_2020 - Viraj\
       Large-scale run: 49 elements, 7 pointings, 64 bands\
       Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
-      Aim: To present the power spectra plots in the upcoming Sims&Analysis telecon (on 12/03/2020)
+      Aim: To present the power spectra plots in the upcoming Sims&Analysis telecon (on 12/03/2020)\
       Problems: Not completed due to file-system problems with the $(SCRATCH) space
 
-   2. run_e_16_03_2020 - Viraj
-      Same as #i 
-      Attempt to run in the home directory
+   2. run_e_16_03_2020 - Viraj\
+      Same as #i \
+      Attempt to run in the home directory\
       Problem: Too slow, canceled 
 
    3. run_e_23_03_2020 - Viraj (**IN PROGRESS**)\
-      Same as #i 
+      Same as #i \
       **Update**: Attempt to run in $(SCRATCH) space again; hopefully, the problems in Baobab are solved
