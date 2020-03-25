@@ -31,7 +31,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       The redundancy boost increased from 20 to 40 for full sensitivity for a lower number of array elements (5)
       mmax limited to 300 instead of 400
 
-   6. run_02_2020_c_6 - Viraj and Devin\
+   6. run_02_2020_c_6 - Devin (on hippo) and Viraj\
       Double KL transformation with threshold=5 and  foreground_threshold=10
       Power spectrum estimation with threshold=1 and fg_threshold=10
       Redundancy_boost=20
