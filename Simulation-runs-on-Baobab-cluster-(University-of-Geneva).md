@@ -76,5 +76,5 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
 
    3. run_e_23_03_2020 - Viraj\
       Same as #i \
-      **Update**: Attempt to run in $(SCRATCH) space again; hopefully, the problems in Baobab are solved
+      **Update**: Attempt to run in $(SCRATCH) space again; hopefully, the problems in Baobab are solved\
       Result: No problem with scratch, but 20 timestreams too many for the 4-00:00:00 time limit on the cluster (only 12 completed)
