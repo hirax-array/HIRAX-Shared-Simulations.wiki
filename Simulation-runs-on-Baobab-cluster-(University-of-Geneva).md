@@ -82,13 +82,13 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
 5. 1. run_f_09_04_2020 - Viraj\
       Small-scale run: 25 elements, 7 pointings, 32 bands \
       Single time-stream \
-      Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']
+      Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']\
       Power spectrum estimation with threshold=1\
-      ** USING GAUSSIAN BEAM ** 
+      **USING GAUSSIAN BEAM** 
 
    2. run_f_16_04_2020 - Viraj\
       Small-scale run: 25 elements, 7 pointings, 32 bands \
       Single time-stream \
-      Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']
+      Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']\
       Power spectrum estimation with threshold=1\
-      ** USING CST BEAM ** 
+      **USING CST BEAM** 
