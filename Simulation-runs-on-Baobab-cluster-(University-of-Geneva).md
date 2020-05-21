@@ -49,8 +49,8 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
       Aim: To observe the consistency in the power spectra for different realizations of 21cm sky\
       Problems: Run interrupted in between; The problem with the covariance matrix persists\
-      **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky **--nside=256** --freq ...)
-      **Edit**: There was nothing wrong with cora-makesky command
+      **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky **--nside=256** --freq ...)\
+      **Update2**: There was nothing wrong with cora-makesky command
 
    2. run_d_03_03_20_2 - Viraj\
       Small-scale run: 25 elements, 7 pointings, 32 bands \
