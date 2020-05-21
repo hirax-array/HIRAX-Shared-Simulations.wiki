@@ -6,7 +6,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
    2. run_01_2019_b - Devin \
       Large-scale run: 49 elements, 7 pointings, 64 bands (Difference between #i and #ii unknown?)
 
-3. 1. run_02_2020_c - Viraj \
+2. 1. run_02_2020_c - Viraj \
       Small-scale run (first attempt): 25 elements, 7 pointings, 32 bands \
       Problem: With number of k_perp bands = 15 (with k_perp varying from 0 to 0.15), there seems to be some problem with the covariance matrix due to ZeroDivisionError probably (singular matrix somewhere)
       **Update**: cora-makesky: nside error: nside=64 instead of nside=256 (incorrect command: cora-makesky --nside=256 --freq ...)
@@ -44,7 +44,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       k_par num=15
       **Update**: Redundancy_boost=40; mmax=300
       
-4. 1. run_d_03_03_20 - Viraj\
+3. 1. run_d_03_03_20 - Viraj\
       Small-scale run: 25 elements, 7 pointings, 32 bands \
       Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
       Aim: To observe the consistency in the power spectra for different realizations of 21cm sky\
@@ -63,7 +63,7 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       Lower number of bins in k_par direction, num=15
 
 
-7. 1. run_e_05_03_2020 - Viraj\
+4. 1. run_e_05_03_2020 - Viraj\
       Large-scale run: 49 elements, 7 pointings, 64 bands\
       Multiple timestreams (20 total) included in _pipe_params.yaml_ corresponding to different realizations of 21cm sky\
       Aim: To present the power spectra plots in the upcoming Sims&Analysis telecon (on 12/03/2020)\
@@ -78,3 +78,17 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       Same as #i \
       **Update**: Attempt to run in $(SCRATCH) space again; hopefully, the problems in Baobab are solved\
       Result: No problem with scratch, but 20 timestreams too many for the 4-00:00:00 time limit on the cluster (only 12 completed)
+
+5. 1. run_f_09_04_2020 - Viraj\
+      Small-scale run: 25 elements, 7 pointings, 32 bands \
+      Single time-stream \
+      Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']
+      Power spectrum estimation with threshold=1\
+      ** USING GAUSSIAN BEAM ** 
+
+   2. run_f_16_04_2020 - Viraj\
+      Small-scale run: 25 elements, 7 pointings, 32 bands \
+      Single time-stream \
+      Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']
+      Power spectrum estimation with threshold=1\
+      ** USING CST BEAM ** 
