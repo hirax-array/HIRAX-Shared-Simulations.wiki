@@ -5,7 +5,7 @@ This page informs about the detailed process of switching to another branch in a
 2. Fetch and view all the branches using
 >  `git branch -a`\
 >  `git fetch --all`\
->  `git branch -a`\
+>  `git branch -a`
 3. Then for switching to the desired branch (eg.: from `master` to `upstream_merge`)
 >  `git checkout upstream_merge`
 4. If you are using the anaconda environment `HIRAX-Shared-Simulations`, run \
