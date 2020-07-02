@@ -92,3 +92,6 @@ The following simulation directories are currently present on Baobab(/srv/beegfs
       Multiple KL modes: ['dk_5thresh_fg_10thresh', 'dk_5thresh_fg_100thresh', 'dk_5thresh_fg_1000thresh', 'dk_10thresh_fg_100thresh', 'dk_1thresh_fg_100thresh', 'kl_0thresh_nofg', 'kl_1thresh_nofg', 'kl_5thresh_nofg', 'kl_10thresh_nofg']\
       Power spectrum estimation with threshold=1\
       **USING CST BEAM** 
+
+
+**NOT UPDATED**
