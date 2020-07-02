@@ -1,4 +1,4 @@
-**NOT UP TO DATE**
+**NOT UP-TO-DATE**
 
 The following simulation directories are currently present on Baobab(/srv/beegfs/scratch/users/n/nistanev/***_directory):
 
